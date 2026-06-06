@@ -1,7 +1,7 @@
 name: Bug Report
-  description: Something not working
-  labels: ["bug"]
-  body:
+description: Something not working
+labels: ["bug"]
+body:
     - type: markdown
       attributes:
         value: "Please fill in the details below."
